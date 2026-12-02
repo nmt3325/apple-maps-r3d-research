@@ -1,5 +1,9 @@
 # Apple Maps R3D / Flyover research
 
+## Further work
+
+[ios-maps-research](https://github.com/IvanChanPing/ios-maps-research) takes this further and includes tools to keep working on it.
+
 ## iOS ネイティブ・視界に応じた直接取得
 
 `ios/R3DExplorer.xcodeproj` に SwiftUI + Metal の iPhone / iPad アプリを追加。Apple Maps の R3D / C3MM を端末から直接取得し、独立 decoder を端末内で実行する。カメラ移動に応じた取得、全高さ、距離別 LOD、視界外モデルの解放、容量制限付きキャッシュ、青空・太陽・雲を実装している。既存の研究用 Web ビューアも保持する。
@@ -105,4 +109,3 @@ python3 -m unittest audit.test_numeric_codec -v
 - AppleのSplat shaderに由来するalpha式は調査済みですが、公式uniform値・タイル累積・LOD・最終合成のpixel parityは未達です。
 
 リポジトリは研究スナップショットです。コード・第三者由来資料・Apple由来データの出所は[PROVENANCE](docs/PROVENANCE.md)で区別しています。一括でMIT等のライセンスを適用していません。
-
